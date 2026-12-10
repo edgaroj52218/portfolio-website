@@ -112,12 +112,18 @@ export default function CareerPathwayExplorer() {
           <p>
             Fangze searched <strong>walking</strong> and got IT Support because a passage mentions
             walking someone through a fix. This showed that a valid citation can accompany a weak
-            recommendation. We recorded the finding and added it to the project’s hosted check notes.
-            The ranking issue is open. A retest should check that <strong>walking</strong> returns no
-            recommendation while <strong>helping people troubleshoot computers</strong> still returns
-            IT Support.
+            recommendation.
             {" "}<a href={repo + "/issues/5"}>Peer review issue #5</a>
             {" · "}<a href={repo + "/pull/6"}>Hosted check documentation change</a>
+          </p>
+          <p>
+            In my local fix, a match based on a single shared word needs support from the pathway
+            title or its curated tags. A December 10 retest of local commit <code>08d02d3</code>
+            imported the pathways into a fresh SQLite database. Both <strong>walking</strong> and
+            {" "}<strong>baking bread</strong> returned zero results. Both <strong>fixing computers
+            and helping people</strong> and <strong>helping people troubleshoot computers</strong>
+            still returned IT Support and matched its skills section. The issue is open while the
+            fix awaits integration and a hosted retest.
           </p>
           <p>
             The six-reviewed-pathway target, the exact revision imported on the host, and a full
